@@ -11,8 +11,7 @@
 #ifndef DATASET_H
 #define DATASET_H
 
-template <class T> class Dataset
-{
+template <class T> class Dataset{
     private:
     T* items;
     int size;
@@ -31,12 +30,14 @@ template <class T> class Dataset
         }
         delete[] items;
     }
+
 /**
  * @brief This will do is basically the same as a vector.
  *  whenever theres a new info, it will delete its old size and expanded into a new one.
  * 
  * @param ptr 
  */
+
     void add(T* ptr){
         if(ptr == nullptr){
             throw InvalidStats("Error! System states that the Stats are invalid");

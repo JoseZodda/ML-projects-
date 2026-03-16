@@ -68,6 +68,7 @@ FeatureVector& operator = (const FeatureVector& other) {
 int getSize() const{
     return size;
 }
+
 /**
  * @brief These two focus solely making sure the information is the same as the rest, otherwise.. throws an exception.
  * 
@@ -89,6 +90,7 @@ void set(int index, double value){
         *(size + index) = value;
     }
 }
+
      return 0;
 
 };

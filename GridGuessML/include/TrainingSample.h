@@ -26,11 +26,12 @@ class TrainingSample{
 
     const FeatureVector<double>& setX() const {};
     double getY() const{};
+    double getX() const{};
 
 // This is considered optional but i plan to look into as i causes some issues for me.
-    //int FeatureCount() const{
-        //return x.getSize();
-    //}
+    int Feature_Count() const{
+        return x.getSize();
+    }
 };
 
 #endif
